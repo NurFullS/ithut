@@ -1,0 +1,9 @@
+module.exports = {
+  theme: {
+    screens: {
+      'phone': '480px',
+      'tablet': '768px',
+      'desktop': '1200px',
+    }
+  }
+}
